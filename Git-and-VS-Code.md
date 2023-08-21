@@ -1,5 +1,8 @@
 ## Setting Up Git and VS Code for GitHub: A Step-by-Step Guide
 
+- Git is a widely used Version Control software
+- VS Code is a widely used and versatile text editor for modelers and developers 
+
 
 ***Check for Existing Git Installation:***
 
