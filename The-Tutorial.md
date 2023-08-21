@@ -38,7 +38,7 @@ Verify your email address by following the link sent to your email.
 
 - Connecting to Company GitHub and Cloning a Repository:
 
-    1. Open your browser and navigate to your company's GitHub repository.
+    1. Open your browser and navigate to your organization's GitHub repository.
     2. Click on the "Code" button and copy the repository's URL.
 
 - Cloning the Repository Using VS Code:
