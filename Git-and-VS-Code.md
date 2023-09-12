@@ -256,6 +256,6 @@ You'll see a progress bar indicating the installation process.
 **6. Restart VS Code (if Required):**
 
 After the installation is complete, you might be prompted to restart Visual Studio Code.\
-If prompted, click on the "Restart" button.
+If prompted, click on the "Restart" button.  
 
-## You are all set up !!! ##
+You are all set up !!!
