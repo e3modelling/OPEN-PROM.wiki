@@ -7,3 +7,5 @@ OPEN-PROM ("open PROMETHEUS") is an energy-economy model currently under develop
 Extensive documentation of the PROMETHEUS model (on which both MENA-EDS and OPEN-PROM are based) can be found here: https://e3modelling.com/modelling-tools/prometheus/
 
 OPEN-PROM is written in GAMS (*G*eneral *A*lgebraic *M*odelling *S*ystem https://gams.com/) and its main file is `main.gms`.
+
+Model developers: To install the necessary software (GAMS, Git, VScode), start here: https://github.com/e3modelling/OPEN-PROM/wiki/Git-and-VS-Code
