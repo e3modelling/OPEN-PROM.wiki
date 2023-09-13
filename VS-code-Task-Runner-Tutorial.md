@@ -4,7 +4,7 @@ This tutorial is a step by step guide to installing the task runner extension as
 
 ### Warning:
 ---
-It is recommended that you follow this tutorial after you have successfully completed the `Tutorial.md` and have cloned the repository with all the necessary extensions.
+It is recommended that you follow this tutorial after you have successfully completed the [how-to-install-vscode-and-git-tutorial](https://github.com/e3modelling/OPEN-PROM/wiki/Git-and-VS-Code) and have cloned the repository with all the necessary extensions.
 
 ## Step by step guide
 
