@@ -8,4 +8,4 @@ Extensive documentation of the PROMETHEUS model (on which both MENA-EDS and OPEN
 
 OPEN-PROM is written in GAMS (*G*eneral *A*lgebraic *M*odelling *S*ystem https://gams.com/) and its main file is `main.gms`.
 
-Model developers: To have the necessary software (GAMS, Git, VScode), install GAMS (if haven't done so already), add GAMS to your PATH variable, and then proceed to this Wiki page:  [Git and VScode](https://github.com/e3modelling/OPEN-PROM/wiki/Git-and-VS-Code)
+Model developers: To have the necessary software (GAMS, Git, VScode), install GAMS (if you haven't done so already), add GAMS to your PATH variable, and then proceed to this Wiki page:  [Git and VScode](https://github.com/e3modelling/OPEN-PROM/wiki/Git-and-VS-Code)
