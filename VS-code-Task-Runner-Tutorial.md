@@ -1,6 +1,6 @@
 # Task Runner Tutorial
 
-This tutorial is a step by step guide to installing the task runner extension as well as utilizing a custom button, which function is to run the GAMS code exactly like the Run (F9) button in `GAMS studio`.
+This tutorial is a step by step guide to installing the task runner extension as well as utilizing a custom button, which function is to run the GAMS code exactly like the Run (F9) button in *GAMS studio*.
 
 ### Warning:
 ---
