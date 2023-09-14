@@ -12,6 +12,6 @@ devtools::install_github("https://github.com/e3modelling/mrprom")
 
 Those commands will install the `mrprom` package, as well as additional dependencies that are necessary for its functionality. Please note, that you may be prompted to install the RBuildTools utility, so proceed in doing that too.
 
-## Loading the Input Data Files 
-As mentioned in the [Task Runner Tutorial](https://github.com/e3modelling/OPEN-PROM/wiki/VS-code-Task-Runner-Tutorial), OPEN-PROM can be executed by clicking **Task Runner > GAMS** on the Visual Studio Code menu. This will invoke the `LoadMadratData.R` script that utilizes the `mrprom` package to load all the necessary 
+## Executing the OPEN-PROM Model 
+As mentioned in the [Task Runner Tutorial](https://github.com/e3modelling/OPEN-PROM/wiki/VS-code-Task-Runner-Tutorial), the OPEN-PROM model can be executed by clicking **Task Runner > GAMS** on the Visual Studio Code menu. This will invoke the `LoadMadratData.R` script that utilizes the `mrprom` package, to process all datasets that are necessary to successfuly run the model. If everything goes well, a number of CSV files will be stored in the root directory of OPEN-PROM. The entire process output will be available on the Visual Studio Code terminal, so you can catch any errors, or simply monitor the R and GAMS code execution!
 
