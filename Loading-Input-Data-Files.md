@@ -1,4 +1,4 @@
-# Loading Input Data Files
+# How to Load Data Files with mrprom
 In this tutorial, you will find a brief guide about loading input data files to the OPEN-PROM model. This is accomplished by utilizing the complementary `mrprom` R package, that is also developed by E3-Modelling.
 
 ## Installing Necessary Software and Libraries
