@@ -7,7 +7,7 @@ VExportsFake.FX(runCy,EFS,YTIME)$(not IMPEF(EFS)) = 0;
 VFkImpAllFuelsNotNatGas.FX(runCy,EFS,YTIME)$(not IMPEF(EFS)) = 0;
 VScalFacPlaDisp.LO(runCy, HOUR, YTIME)=-1;
 ```
-As we can see, this comment starts with the `FIXME:` string, which is **necessary** so it gets parsed in the correct manner, and subsequently added as a new issue. Afterwards, a brief description of the bug/issue is included, that should be informative and brief. As you might expect, this description will be the title of the generated issue. In the next line, we can assign our Github username to the `author` parameter, this is optional but strongly encouraged as a best practice. You should keep in mind that `FIXME` comments will only be converted to issues after a successful pull request, when the branch is merged to `main`. 
+As we can see, this comment starts with the `FIXME:` string, which is **necessary** so it gets parsed in the correct manner, and subsequently added as a new issue. Afterwards, a description of the bug/issue is included, that should be informative and brief. As you might expect, this description will be the title of the generated issue. In the next line, we can assign our Github username to the `author` parameter, this is optional but strongly encouraged as a best practice. You should keep in mind that `FIXME` comments will only be converted to issues after a successful pull request, when the branch is merged to `main`. 
 
 <img src="https://github.com/e3modelling/OPEN-PROM/assets/9198526/ea8e73f2-b841-48bf-ab29-5fc21685d715" width="600" >
 
