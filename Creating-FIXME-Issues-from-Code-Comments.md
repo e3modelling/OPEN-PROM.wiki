@@ -10,7 +10,7 @@ VScalFacPlaDisp.LO(runCy, HOUR, YTIME)=-1;
 VLoadCurveConstr.LO(runCy,YTIME)=0;
 VLoadCurveConstr.L(runCy,YTIME)=0.01;
 ```
-As we can see, this comment starts with `FIXME:`, this is *necessary* so it gets parsed in the correct manner, and subsequently added as a new issue. Afterwards, a brief description of the bug/issue is included, that should be descriptive and brief. As you might expect, this description will be the title of the generated issue. 
+As we can see, this comment starts with `FIXME:`, this is **necessary** so it gets parsed in the correct manner, and subsequently added as a new issue. Afterwards, a brief description of the bug/issue is included, that should be descriptive and brief. As you might expect, this description will be the title of the generated issue. 
 
 
 
